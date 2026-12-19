@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">How I work</title>
+<desc id="d">Listen to the business problem like an account manager, plan the strategy like a founder, build in Python, JavaScript, React, Node and SQL, automate with Claude, MCP and agents with a human in the loop, and scale on AWS, Vercel, Supabase and Docker.</desc>
+<style>
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<rect width="1200" height="300" fill="#0F1513"/>
+<path d="M140,110 C220,64 290,64 370,110 C450,156 520,156 600,110 C680,64 750,64 830,110 C910,156 980,156 1060,110" fill="none" stroke="#26302C" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+
+  <circle r="6" fill="#E57A47">
+    <animateMotion dur="7s" begin="0.00s" repeatCount="indefinite" path="M140,110 C220,64 290,64 370,110 C450,156 520,156 600,110 C680,64 750,64 830,110 C910,156 980,156 1060,110" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .6 1"/>
+  </circle>
+  <circle r="6" fill="#4FB3A0">
+    <animateMotion dur="7s" begin="2.33s" repeatCount="indefinite" path="M140,110 C220,64 290,64 370,110 C450,156 520,156 600,110 C680,64 750,64 830,110 C910,156 980,156 1060,110" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .6 1"/>
+  </circle>
+  <circle r="6" fill="#E57A47">
+    <animateMotion dur="7s" begin="4.66s" repeatCount="indefinite" path="M140,110 C220,64 290,64 370,110 C450,156 520,156 600,110 C680,64 750,64 830,110 C910,156 980,156 1060,110" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .6 1"/>
+  </circle>
+
+  <circle cx="140" cy="110" r="36" fill="none" stroke="#E57A47" stroke-width="1.5" opacity=".5">
+    <animate attributeName="r" values="36;50;36" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".5;0;.5" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="140" cy="110" r="34" fill="#0F1513" stroke="#E57A47" stroke-width="2"/>
+  <text x="140" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#E57A47">01</text>
+  <text x="140" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#F3EDE4">Listen</text>
+  <text x="140" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">the business problem,</text>
+  <text x="140" y="239" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">like an account manager</text>
+  <circle cx="370" cy="110" r="36" fill="none" stroke="#4FB3A0" stroke-width="1.5" opacity=".5">
+    <animate attributeName="r" values="36;50;36" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".5;0;.5" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="370" cy="110" r="34" fill="#0F1513" stroke="#4FB3A0" stroke-width="2"/>
+  <text x="370" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#4FB3A0">02</text>
+  <text x="370" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#F3EDE4">Plan</text>
+  <text x="370" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">the strategy and the numbers,</text>
+  <text x="370" y="239" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">like a founder</text>
+  <circle cx="600" cy="110" r="36" fill="none" stroke="#F3EDE4" stroke-width="1.5" opacity=".5">
+    <animate attributeName="r" values="36;50;36" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".5;0;.5" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="110" r="34" fill="#0F1513" stroke="#F3EDE4" stroke-width="2"/>
+  <text x="600" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#F3EDE4">03</text>
+  <text x="600" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#F3EDE4">Build</text>
+  <text x="600" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">in Python, JavaScript,</text>
+  <text x="600" y="239" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">React, Node and SQL</text>
+  <circle cx="830" cy="110" r="36" fill="none" stroke="#E57A47" stroke-width="1.5" opacity=".5">
+    <animate attributeName="r" values="36;50;36" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".5;0;.5" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="830" cy="110" r="34" fill="#0F1513" stroke="#E57A47" stroke-width="2"/>
+  <text x="830" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#E57A47">04</text>
+  <text x="830" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#F3EDE4">Automate</text>
+  <text x="830" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">with Claude, MCP and</text>
+  <text x="830" y="239" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">agents, human in the loop</text>
+  <circle cx="1060" cy="110" r="36" fill="none" stroke="#4FB3A0" stroke-width="1.5" opacity=".5">
+    <animate attributeName="r" values="36;50;36" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".5;0;.5" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1060" cy="110" r="34" fill="#0F1513" stroke="#4FB3A0" stroke-width="2"/>
+  <text x="1060" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#4FB3A0">05</text>
+  <text x="1060" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#F3EDE4">Scale</text>
+  <text x="1060" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">on AWS, Vercel, Supabase</text>
+  <text x="1060" y="239" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A9A39A">and Docker</text>
+
+</svg>

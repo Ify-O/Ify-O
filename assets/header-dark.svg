@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">Ifeoma Osegbo: AI, Paid Media, Web and Cloud</title>
+<desc id="d">I turn business problems into AI agents that do real work, campaigns that grow revenue, workflows that run themselves, sales pipelines that connect, data you can act on, and solutions that launch fast and scale.</desc>
+<style>
+
+.fade { opacity: 0; animation: fadeUp 0.9s cubic-bezier(.2,.7,.2,1) forwards; }
+.d1 { animation-delay: .1s } .d2 { animation-delay: .25s } .d3 { animation-delay: .4s }
+.d4 { animation-delay: .55s } .d5 { animation-delay: .7s }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+.blink { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<defs>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.3" fill="#1C2522"/>
+  </pattern>
+</defs>
+<rect width="1200" height="430" fill="#0F1513"/>
+<rect width="1200" height="430" fill="url(#grid)"/>
+<rect width="1200" height="5" fill="#E57A47"/>
+
+<g class="fade d1">
+  <rect x="80" y="96" width="34" height="2" fill="#E57A47"/>
+  <text x="126" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#E57A47">HELLO, I'M</text>
+</g>
+<text class="fade d2" x="76" y="196" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="86" fill="#F3EDE4">Ifeoma Osegbo</text>
+<text class="fade d3" x="80" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="3" fill="#A9A39A">AI &amp; AUTOMATION  ·  <tspan fill="#4FB3A0">PAID MEDIA</tspan>  ·  WEB &amp; CLOUD</text>
+<g class="fade d4">
+  <text x="80" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#A9A39A"><tspan fill="#4FB3A0">~/ifeoma</tspan> $ I turn business problems into</text>
+  
+  <clipPath id="c0"><rect x="80" y="322" height="42" width="0">
+    <animate attributeName="width" dur="27.599999999999998s" repeatCount="indefinite"
+      values="0.0;0.0;423.4;423.4;0.0;0.0" keyTimes="0.0000;0.0109;0.0652;0.1232;0.1413;1.0000"/>
+  </rect></clipPath>
+  <text clip-path="url(#c0)" x="80" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" fill="#E57A47">AI agents that do real work.</text>
+  <clipPath id="c1"><rect x="80" y="322" height="42" width="0">
+    <animate attributeName="width" dur="27.599999999999998s" repeatCount="indefinite"
+      values="0.0;0.0;423.4;423.4;0.0;0.0" keyTimes="0.0000;0.1775;0.2319;0.2899;0.3080;1.0000"/>
+  </rect></clipPath>
+  <text clip-path="url(#c1)" x="80" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" fill="#E57A47">campaigns that grow revenue.</text>
+  <clipPath id="c2"><rect x="80" y="322" height="42" width="0">
+    <animate attributeName="width" dur="27.599999999999998s" repeatCount="indefinite"
+      values="0.0;0.0;453.5;453.5;0.0;0.0" keyTimes="0.0000;0.3442;0.3986;0.4565;0.4746;1.0000"/>
+  </rect></clipPath>
+  <text clip-path="url(#c2)" x="80" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" fill="#E57A47">workflows that run themselves.</text>
+  <clipPath id="c3"><rect x="80" y="322" height="42" width="0">
+    <animate attributeName="width" dur="27.599999999999998s" repeatCount="indefinite"
+      values="0.0;0.0;438.4;438.4;0.0;0.0" keyTimes="0.0000;0.5109;0.5652;0.6232;0.6413;1.0000"/>
+  </rect></clipPath>
+  <text clip-path="url(#c3)" x="80" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" fill="#E57A47">sales pipelines that connect.</text>
+  <clipPath id="c4"><rect x="80" y="322" height="42" width="0">
+    <animate attributeName="width" dur="27.599999999999998s" repeatCount="indefinite"
+      values="0.0;0.0;303.0;303.0;0.0;0.0" keyTimes="0.0000;0.6775;0.7319;0.7899;0.8080;1.0000"/>
+  </rect></clipPath>
+  <text clip-path="url(#c4)" x="80" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" fill="#E57A47">data you can act on.</text>
+  <clipPath id="c5"><rect x="80" y="322" height="42" width="0">
+    <animate attributeName="width" dur="27.599999999999998s" repeatCount="indefinite"
+      values="0.0;0.0;558.8;558.8;0.0;0.0" keyTimes="0.0000;0.8442;0.8986;0.9565;0.9746;1.0000"/>
+  </rect></clipPath>
+  <text clip-path="url(#c5)" x="80" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" fill="#E57A47">solutions that launch fast and scale.</text>
+  <rect class="blink" x="80" y="330" width="3" height="28" fill="#F3EDE4">
+    <animate attributeName="x" dur="27.599999999999998s" repeatCount="indefinite"
+      values="80.0;83.0;506.4;506.4;83.0;83.0;506.4;506.4;83.0;83.0;536.5;536.5;83.0;83.0;521.5;521.5;83.0;83.0;386.0;386.0;83.0;83.0;641.8;641.8;83.0;83.0" keyTimes="0.0000;0.0109;0.0652;0.1232;0.1413;0.1775;0.2319;0.2899;0.3080;0.3442;0.3986;0.4565;0.4746;0.5109;0.5652;0.6232;0.6413;0.6775;0.7319;0.7899;0.8080;0.8442;0.8986;0.9565;0.9746;1.0000"/>
+  </rect>
+</g>
+
+<g class="fade d5">
+  <path d="M930.0,87.0 C1000.0,87.3 1027.9,90.3 1056.4,142.0 C1085.0,193.7 1068.7,216.4 1033.9,275.0 C999.2,333.6 989.1,353.9 930.0,355.0 C870.9,356.1 854.4,337.9 819.1,279.0 C783.9,220.2 771.3,193.8 801.8,141.0 C832.3,88.2 860.0,86.7 930.0,87.0 Z" fill="#1E5A50">
+    <animate attributeName="d" dur="14s" repeatCount="indefinite" values="M930.0,87.0 C1000.0,87.3 1027.9,90.3 1056.4,142.0 C1085.0,193.7 1068.7,216.4 1033.9,275.0 C999.2,333.6 989.1,353.9 930.0,355.0 C870.9,356.1 854.4,337.9 819.1,279.0 C783.9,220.2 771.3,193.8 801.8,141.0 C832.3,88.2 860.0,86.7 930.0,87.0 Z;M930.0,70.0 C990.0,70.5 1003.3,93.5 1037.4,153.0 C1071.4,212.5 1083.4,236.4 1053.8,286.5 C1024.3,336.6 999.8,334.0 930.0,335.0 C860.2,336.0 830.6,340.6 800.1,290.0 C769.6,239.4 783.4,211.5 819.1,151.0 C854.9,90.5 870.0,69.5 930.0,70.0 Z;M930.0,80.0 C996.9,79.3 1022.9,88.5 1053.8,143.5 C1084.8,198.5 1076.6,219.1 1042.6,280.0 C1008.5,340.9 989.5,366.4 930.0,365.0 C870.5,363.6 858.9,335.2 826.1,275.0 C793.2,214.8 781.9,199.6 810.5,146.0 C839.1,92.4 863.1,80.7 930.0,80.0 Z;M930.0,87.0 C1000.0,87.3 1027.9,90.3 1056.4,142.0 C1085.0,193.7 1068.7,216.4 1033.9,275.0 C999.2,333.6 989.1,353.9 930.0,355.0 C870.9,356.1 854.4,337.9 819.1,279.0 C783.9,220.2 771.3,193.8 801.8,141.0 C832.3,88.2 860.0,86.7 930.0,87.0 Z" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/>
+  </path>
+  <circle cx="930" cy="215" r="178" fill="none" stroke="#E57A47" stroke-width="1.4" stroke-dasharray="3 9" opacity=".8">
+    <animateTransform attributeName="transform" type="rotate" from="0 930 215" to="360 930 215" dur="60s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1040" cy="92" r="32" fill="#E57A47">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+  </circle>
+  <text x="930" y="238" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="76" fill="#F3EDE4">IO</text>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 930 215" to="360 930 215" dur="48s" repeatCount="indefinite"/>
+    
+    <g transform="translate(1108.0,215.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="48s" repeatCount="indefinite"/>
+        <rect x="-16.5" y="-14" width="33.0" height="28" rx="14" fill="#0F1513" stroke="#E57A47" stroke-width="1.5"/>
+        <text x="0" y="5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F3EDE4">AI</text>
+      </g>
+    </g>
+    <g transform="translate(1019.0,369.2)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="48s" repeatCount="indefinite"/>
+        <rect x="-20.8" y="-14" width="41.5" height="28" rx="14" fill="#0F1513" stroke="#4FB3A0" stroke-width="1.5"/>
+        <text x="0" y="5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F3EDE4">Ads</text>
+      </g>
+    </g>
+    <g transform="translate(841.0,369.2)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="48s" repeatCount="indefinite"/>
+        <rect x="-20.8" y="-14" width="41.5" height="28" rx="14" fill="#0F1513" stroke="#E57A47" stroke-width="1.5"/>
+        <text x="0" y="5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F3EDE4">CRM</text>
+      </g>
+    </g>
+    <g transform="translate(752.0,215.0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="48s" repeatCount="indefinite"/>
+        <rect x="-25.0" y="-14" width="50.0" height="28" rx="14" fill="#0F1513" stroke="#4FB3A0" stroke-width="1.5"/>
+        <text x="0" y="5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F3EDE4">Data</text>
+      </g>
+    </g>
+    <g transform="translate(841.0,60.8)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="48s" repeatCount="indefinite"/>
+        <rect x="-20.8" y="-14" width="41.5" height="28" rx="14" fill="#0F1513" stroke="#E57A47" stroke-width="1.5"/>
+        <text x="0" y="5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F3EDE4">Web</text>
+      </g>
+    </g>
+    <g transform="translate(1019.0,60.8)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="48s" repeatCount="indefinite"/>
+        <rect x="-29.2" y="-14" width="58.5" height="28" rx="14" fill="#0F1513" stroke="#4FB3A0" stroke-width="1.5"/>
+        <text x="0" y="5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F3EDE4">Cloud</text>
+      </g>
+    </g>
+  </g>
+</g>
+
+</svg>
