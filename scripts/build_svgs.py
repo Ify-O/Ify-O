@@ -179,7 +179,7 @@ def highlights(t):
         ("✓", ok, "8+ yrs  ", "sales, business development and client relationships"),
         ("✓", ok, "2+ yrs  ", "paid media across Google, Meta and TikTok"),
         ("✓", ok, "AWS     ", "Certified Cloud Practitioner, trained software developer"),
-        ("✓", ok, "Master's", "in Management, Magna Cum Laude"),
+        ("✓", ok, "Master's", "in Business Management, Magna Cum Laude"),
         ("→", a, "now     ", "High-Value Account Manager, Google Ads · TP · UK & Ireland"),
     ]
     cmd, end = typed([[("$ ", ok), ("ifeoma ", i_), ("--highlights", a)]], 92, 104, 0, 16, 0.4, 0.05, 0, "cm", t)
@@ -205,7 +205,7 @@ def highlights(t):
     return svg(W, H, body, "Highlights",
                "8+ years in sales, business development and client relationships. 2+ years in paid media across "
                "Google, Meta and TikTok. AWS Certified Cloud Practitioner and trained software developer. "
-               "Master's in Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.",
+               "Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.",
                css)
 
 
@@ -323,7 +323,7 @@ def stack(t):
 
 EDUCATION = [
     ("2025-26", "Software & Web Development", "MigraCode Barcelona · 600+ hours, full stack"),
-    ("2022-25", "Master in Management", "EU Business School · Magna Cum Laude"),
+    ("2022-25", "Master's in Business Management", "EU Business School · Magna Cum Laude"),
     ("2024-25", "AWS re/Start, Cloud Computing", "MigraCode Barcelona with Amazon Web Services"),
     ("2012-16", "BA (Hons) Theatre Arts", "University of Ibadan · communication and performance"),
     ("2011", "HND Mass Communication", "University of Ibadan"),

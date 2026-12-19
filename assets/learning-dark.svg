@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="738" viewBox="0 0 1200 738" role="img" aria-labelledby="t d">
 <title id="t">Education and certifications</title>
-<desc id="d">Education, newest first: Software &amp; Web Development, MigraCode Barcelona · 600+ hours, full stack, 2025-26; Master in Management, EU Business School · Magna Cum Laude, 2022-25; AWS re/Start, Cloud Computing, MigraCode Barcelona with Amazon Web Services, 2024-25; BA (Hons) Theatre Arts, University of Ibadan · communication and performance, 2012-16; HND Mass Communication, University of Ibadan, 2011. Certifications: Google Ads Search Certification, Google, 2026; AI-Powered Search Ads for Strategists, Google, 2026; Create and Convert Demand with Demand Gen, Google, 2026; Introduction to Python, DataCamp, 2026; AWS Certified Cloud Practitioner, Amazon Web Services, 2025; AWS re/Start Graduate, Amazon Web Services, 2025; Forward Program, McKinsey &amp; Company.</desc>
+<desc id="d">Education, newest first: Software &amp; Web Development, MigraCode Barcelona · 600+ hours, full stack, 2025-26; Master's in Business Management, EU Business School · Magna Cum Laude, 2022-25; AWS re/Start, Cloud Computing, MigraCode Barcelona with Amazon Web Services, 2024-25; BA (Hons) Theatre Arts, University of Ibadan · communication and performance, 2012-16; HND Mass Communication, University of Ibadan, 2011. Certifications: Google Ads Search Certification, Google, 2026; AI-Powered Search Ads for Strategists, Google, 2026; Create and Convert Demand with Demand Gen, Google, 2026; Introduction to Python, DataCamp, 2026; AWS Certified Cloud Practitioner, Amazon Web Services, 2025; AWS re/Start Graduate, Amazon Web Services, 2025; Forward Program, McKinsey &amp; Company.</desc>
 <style>
 
 .row { opacity: 0; animation: row .6s cubic-bezier(.2,.7,.2,1) forwards; }
@@ -45,7 +45,7 @@
     <text x="180" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2022-25</text>
     <rect x="250" y="166" width="44" height="20" rx="10" fill="rgba(139,123,255,0.14)" stroke="#8B7BFF" stroke-width="1"/>
     <text x="272" y="180" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8B7BFF">edu</text>
-    <text x="310" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">Master in Management</text>
+    <text x="310" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">Master's in Business Management</text>
     <text x="700" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">EU Business School · Magna Cum Laude</text>
   </g>
   <g class="row" style="animation-delay:0.98s">

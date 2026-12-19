@@ -14,7 +14,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
-  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: 8+ years in sales, business development and client relationships. 2+ years in paid media across Google, Meta and TikTok. AWS Certified Cloud Practitioner and trained software developer. Master's in Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.">
+  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: 8+ years in sales, business development and client relationships. 2+ years in paid media across Google, Meta and TikTok. AWS Certified Cloud Practitioner and trained software developer. Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.">
 </picture>
 
 ### `cat how-i-work.yml`
@@ -47,7 +47,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/learning-dark.svg">
-  <img src="assets/learning-light.svg" width="100%" alt="Education and certifications as a git history. Education: Software and Web Development, MigraCode Barcelona, 600+ hours, 2025 to 2026; Master in Management, EU Business School, Magna Cum Laude, 2022 to 2025; AWS re/Start Cloud Computing, 2024 to 2025; BA (Hons) Theatre Arts, University of Ibadan, 2012 to 2016; HND Mass Communication, University of Ibadan, 2011. Certifications: Google Ads Search, AI-Powered Search Ads for Strategists, Demand Gen, Introduction to Python (2026); AWS Certified Cloud Practitioner and AWS re/Start Graduate (2025); McKinsey Forward Program.">
+  <img src="assets/learning-light.svg" width="100%" alt="Education and certifications as a git history. Education: Software and Web Development, MigraCode Barcelona, 600+ hours, 2025 to 2026; Master's in Business Management, EU Business School, Magna Cum Laude, 2022 to 2025; AWS re/Start Cloud Computing, 2024 to 2025; BA (Hons) Theatre Arts, University of Ibadan, 2012 to 2016; HND Mass Communication, University of Ibadan, 2011. Certifications: Google Ads Search, AI-Powered Search Ads for Strategists, Demand Gen, Introduction to Python (2026); AWS Certified Cloud Practitioner and AWS re/Start Graduate (2025); McKinsey Forward Program.">
 </picture>
 
 <sub>**Verify:** [Google Ads Search](https://skillshop.credential.net/e2ced142-1eaf-42f0-886d-f4cb11dfadb3) · [AI-Powered Search Ads](https://skillshop.credential.net/0b3835bf-5a77-4a7b-8a7c-90187a12b8dd) · [Demand Gen](https://skillshop.credential.net/90441db1-b6ba-4697-a97a-ac354d2e2723) · [Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/98e86910517914877aba3815483a2515559e15ce) · [AWS Cloud Practitioner](https://www.credly.com/badges/62fc133e-f29f-4f61-bf04-feb147869f3e/public_url) · [AWS re/Start](https://www.credly.com/badges/74611a27-e9e2-4586-95fe-6d1c8b051c19/public_url) · [McKinsey Forward](https://www.credly.com/badges/e5e5bdec-2d63-4d49-86aa-668536eacc94/linked_in_profile)</sub>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
 <title id="t">Highlights</title>
-<desc id="d">8+ years in sales, business development and client relationships. 2+ years in paid media across Google, Meta and TikTok. AWS Certified Cloud Practitioner and trained software developer. Master's in Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.</desc>
+<desc id="d">8+ years in sales, business development and client relationships. 2+ years in paid media across Google, Meta and TikTok. AWS Certified Cloud Practitioner and trained software developer. Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.</desc>
 <style>
 .blink { animation: blink 1.05s steps(1) infinite; } @keyframes blink { 50% { opacity: 0 } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
@@ -36,7 +36,7 @@
   </g>
   <g opacity="0">
     <set attributeName="opacity" to="1" begin="2.36s"/>
-    <text x="92" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#0E9F6E">✓</tspan>  <tspan fill="#14151A" font-weight="700">Master's</tspan>  <tspan fill="#5E6270">in Management, Magna Cum Laude</tspan></text>
+    <text x="92" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#0E9F6E">✓</tspan>  <tspan fill="#14151A" font-weight="700">Master's</tspan>  <tspan fill="#5E6270">in Business Management, Magna Cum Laude</tspan></text>
   </g>
   <g opacity="0">
     <set attributeName="opacity" to="1" begin="2.58s"/>
