@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t d">
+<title id="t">How I work</title>
+<desc id="d">A pipeline that runs in five stages: listen, to understand the business like an account manager; plan the strategy, budget and numbers like a founder; build in Python, JavaScript, React and SQL, tested and reviewed; automate with Claude, MCP and agents with a human in the loop; ship on AWS, Vercel and Docker, built to scale.</desc>
+<style>
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#ECEEF4" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="250" fill="#FAFAFC"/><rect width="1200" height="250" fill="url(#g)"/>
+<text x="60" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#5E6270"><tspan fill="#5B3DF5">workflow</tspan> · how-i-work.yml · <tspan fill="#0E9F6E">running</tspan></text>
+<rect x="60" y="212" width="1080" height="4" rx="2" fill="#E3E5EC"/>
+<rect x="60" y="212" width="0" height="4" rx="2" fill="#5B3DF5">
+  <animate attributeName="width" values="0;1080;1080" keyTimes="0;0.667;1" dur="9.0s" repeatCount="indefinite"/>
+</rect>
+
+  <rect x="60" y="70" width="196" height="120" rx="10" fill="#FFFFFF" stroke="#E3E5EC"/>
+  <rect x="60" y="70" width="196" height="120" rx="10" fill="none" stroke="#0E9F6E" stroke-width="1.6" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.133;0.133;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(84,100)">
+    <g opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.133;0.133;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="8" fill="none" stroke="#E3E5EC" stroke-width="2.5"/>
+      <path d="M0,-8 A8,8 0 0 1 8,0" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.133;0.133;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="9" fill="#0E9F6E"/>
+      <path d="M-4,0 L-1,3 L4,-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="102" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#14151A">listen</text>
+  <text x="84" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">understand the business</text>
+  <text x="84" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">like an account manager</text>
+  <rect x="281" y="70" width="196" height="120" rx="10" fill="#FFFFFF" stroke="#E3E5EC"/>
+  <rect x="281" y="70" width="196" height="120" rx="10" fill="none" stroke="#0E9F6E" stroke-width="1.6" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.267;0.267;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(305,100)">
+    <g opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.267;0.267;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="8" fill="none" stroke="#E3E5EC" stroke-width="2.5"/>
+      <path d="M0,-8 A8,8 0 0 1 8,0" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.267;0.267;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="9" fill="#0E9F6E"/>
+      <path d="M-4,0 L-1,3 L4,-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="323" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#14151A">plan</text>
+  <text x="305" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">strategy, budget, numbers</text>
+  <text x="305" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">like a founder</text>
+  <rect x="502" y="70" width="196" height="120" rx="10" fill="#FFFFFF" stroke="#E3E5EC"/>
+  <rect x="502" y="70" width="196" height="120" rx="10" fill="none" stroke="#0E9F6E" stroke-width="1.6" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.400;0.400;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(526,100)">
+    <g opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.400;0.400;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="8" fill="none" stroke="#E3E5EC" stroke-width="2.5"/>
+      <path d="M0,-8 A8,8 0 0 1 8,0" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.400;0.400;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="9" fill="#0E9F6E"/>
+      <path d="M-4,0 L-1,3 L4,-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="544" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#14151A">build</text>
+  <text x="526" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">Python · JS · React · SQL</text>
+  <text x="526" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">tested and reviewed</text>
+  <rect x="723" y="70" width="196" height="120" rx="10" fill="#FFFFFF" stroke="#E3E5EC"/>
+  <rect x="723" y="70" width="196" height="120" rx="10" fill="none" stroke="#0E9F6E" stroke-width="1.6" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.533;0.533;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(747,100)">
+    <g opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.533;0.533;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="8" fill="none" stroke="#E3E5EC" stroke-width="2.5"/>
+      <path d="M0,-8 A8,8 0 0 1 8,0" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.533;0.533;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="9" fill="#0E9F6E"/>
+      <path d="M-4,0 L-1,3 L4,-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="765" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#14151A">automate</text>
+  <text x="747" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">Claude · MCP · agents</text>
+  <text x="747" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">human in the loop</text>
+  <rect x="944" y="70" width="196" height="120" rx="10" fill="#FFFFFF" stroke="#E3E5EC"/>
+  <rect x="944" y="70" width="196" height="120" rx="10" fill="none" stroke="#0E9F6E" stroke-width="1.6" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.667;0.667;1" dur="9.0s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(968,100)">
+    <g opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.667;0.667;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="8" fill="none" stroke="#E3E5EC" stroke-width="2.5"/>
+      <path d="M0,-8 A8,8 0 0 1 8,0" fill="none" stroke="#5B3DF5" stroke-width="2.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.667;0.667;1" dur="9.0s" repeatCount="indefinite"/>
+      <circle r="9" fill="#0E9F6E"/>
+      <path d="M-4,0 L-1,3 L4,-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="986" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#14151A">ship</text>
+  <text x="968" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">AWS · Vercel · Docker</text>
+  <text x="968" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5E6270">built to scale</text>
+
+</svg>

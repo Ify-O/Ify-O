@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Highlights</title>
+<desc id="d">8+ years in sales, business development and client relationships. 2+ years in paid media across Google, Meta and TikTok. AWS Certified Cloud Practitioner and trained software developer. Master's in Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.</desc>
+<style>
+.blink { animation: blink 1.05s steps(1) infinite; } @keyframes blink { 50% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#ECEEF4" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="300" fill="#FAFAFC"/><rect width="1200" height="300" fill="url(#g)"/>
+
+<rect x="60" y="50" width="1080" height="230" rx="10" fill="#FFFFFF" stroke="#E3E5EC"/>
+<path d="M60 60a10 10 0 0 1 10-10h1060a10 10 0 0 1 10 10v24H60z" fill="#F1F2F6"/>
+<circle cx="78" cy="67" r="5" fill="#FF5F57"/>
+<circle cx="94" cy="67" r="5" fill="#FEBC2E"/>
+<circle cx="110" cy="67" r="5" fill="#28C840"/>
+<text x="600.0" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5E6270">zsh · highlights</text>
+
+  <clipPath id="cm0"><rect x="92" y="86" height="26" width="0">
+    <animate attributeName="width" from="0" to="206.3" begin="0.40s" dur="1.05s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="92" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" xml:space="preserve" clip-path="url(#cm0)"><tspan fill="#0E9F6E">$ </tspan><tspan fill="#14151A">ifeoma </tspan><tspan fill="#5B3DF5">--highlights</tspan></text>
+
+  <g opacity="0">
+    <set attributeName="opacity" to="1" begin="1.70s"/>
+    <text x="92" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#0E9F6E">✓</tspan>  <tspan fill="#14151A" font-weight="700">8+ yrs  </tspan>  <tspan fill="#5E6270">sales, business development and client relationships</tspan></text>
+  </g>
+  <g opacity="0">
+    <set attributeName="opacity" to="1" begin="1.92s"/>
+    <text x="92" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#0E9F6E">✓</tspan>  <tspan fill="#14151A" font-weight="700">2+ yrs  </tspan>  <tspan fill="#5E6270">paid media across Google, Meta and TikTok</tspan></text>
+  </g>
+  <g opacity="0">
+    <set attributeName="opacity" to="1" begin="2.14s"/>
+    <text x="92" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#0E9F6E">✓</tspan>  <tspan fill="#14151A" font-weight="700">AWS     </tspan>  <tspan fill="#5E6270">Certified Cloud Practitioner, trained software developer</tspan></text>
+  </g>
+  <g opacity="0">
+    <set attributeName="opacity" to="1" begin="2.36s"/>
+    <text x="92" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#0E9F6E">✓</tspan>  <tspan fill="#14151A" font-weight="700">Master's</tspan>  <tspan fill="#5E6270">in Management, Magna Cum Laude</tspan></text>
+  </g>
+  <g opacity="0">
+    <set attributeName="opacity" to="1" begin="2.58s"/>
+    <text x="92" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#5B3DF5">→</tspan>  <tspan fill="#14151A" font-weight="700">now     </tspan>  <tspan fill="#5E6270">High-Value Account Manager, Google Ads · TP · UK &amp; Ireland</tspan></text>
+  </g>
+<rect class="blink" x="92" y="273" width="8" height="16" fill="#5B3DF5" opacity="0">
+  <set attributeName="opacity" to="1" begin="2.80s"/>
+</rect>
+
+</svg>
