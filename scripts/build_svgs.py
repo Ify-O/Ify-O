@@ -318,8 +318,105 @@ def stack(t):
     return svg(W, H, body, "The stack", "Three rotating rings of tools. " + tools + ".")
 
 
+
+# ---------------------------------------------------------------- education + certifications (git log)
+
+EDUCATION = [
+    ("2025-26", "Software & Web Development", "MigraCode Barcelona · 600+ hours, full stack"),
+    ("2022-25", "Master in Management", "EU Business School · Magna Cum Laude"),
+    ("2024-25", "AWS re/Start, Cloud Computing", "MigraCode Barcelona with Amazon Web Services"),
+    ("2012-16", "BA (Hons) Theatre Arts", "University of Ibadan · communication and performance"),
+    ("2011", "HND Mass Communication", "University of Ibadan"),
+]
+CERTS = [
+    ("2026", "Google Ads Search Certification", "Google"),
+    ("2026", "AI-Powered Search Ads for Strategists", "Google"),
+    ("2026", "Create and Convert Demand with Demand Gen", "Google"),
+    ("2026", "Introduction to Python", "DataCamp"),
+    ("2025", "AWS Certified Cloud Practitioner", "Amazon Web Services"),
+    ("2025", "AWS re/Start Graduate", "Amazon Web Services"),
+    ("", "Forward Program", "McKinsey & Company"),
+]
+
+
+def learning(t):
+    a, ok, m, i_ = t["accent"], t["ok"], t["muted"], t["ink"]
+    W = 1200
+    row_h, top = 40, 108
+    lane_a, lane_b = 96, 132
+    rows = []  # (y, lane, kind, date, title, sub)
+    y = top
+    rows.append((y, None, "head", "", "education", ""))
+    y += 34
+    for d, ti, su in EDUCATION:
+        rows.append((y, lane_a, "edu", d, ti, su)); y += row_h
+    y += 6
+    rows.append((y, None, "head", "", "certifications", ""))
+    y += 34
+    branch_start = y - row_h + 4
+    for d, ti, su in CERTS:
+        rows.append((y, lane_b, "cert", d, ti, su)); y += row_h
+    merge_y = y + 6
+    H = merge_y + 70
+
+    edu_ys = [r[0] for r in rows if r[2] == "edu"]
+    cert_ys = [r[0] for r in rows if r[2] == "cert"]
+    main_len = merge_y - edu_ys[0] + 10
+    branch_path = f"M{lane_a},{edu_ys[-1]} C{lane_a},{edu_ys[-1] + 40} {lane_b},{cert_ys[0] - 50} {lane_b},{cert_ys[0]} L{lane_b},{cert_ys[-1]} C{lane_b},{cert_ys[-1] + 30} {lane_a},{merge_y - 20} {lane_a},{merge_y}"
+
+    out = ""
+    for j, (yy, lane, kind, d, ti, su) in enumerate(rows):
+        b = 0.5 + j * 0.16
+        if kind == "head":
+            out += f"""
+  <g class="row" style="animation-delay:{b:.2f}s">
+    <text x="180" y="{yy - 4}" font-family="{MONO}" font-size="13" fill="{m}"># <tspan fill="{a if ti == 'education' else ok}" font-weight="700">{ti}</tspan></text>
+    <line x1="180" y1="{yy + 6}" x2="1140" y2="{yy + 6}" stroke="{t['line']}"/>
+  </g>"""
+            continue
+        col = a if kind == "edu" else ok
+        chip = "edu" if kind == "edu" else "cert"
+        out += f"""
+  <g class="row" style="animation-delay:{b:.2f}s">
+    <circle cx="{lane}" cy="{yy - 5}" r="7" fill="{t['panel']}" stroke="{col}" stroke-width="3"/>
+    <text x="180" y="{yy}" font-family="{MONO}" font-size="13" fill="{t['faint']}">{escape(d or '----')}</text>
+    <rect x="250" y="{yy - 16}" width="44" height="20" rx="10" fill="{t['accent_soft'] if kind == 'edu' else 'none'}" stroke="{col}" stroke-width="1"/>
+    <text x="272" y="{yy - 2}" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="{col}">{chip}</text>
+    <text x="310" y="{yy}" font-family="{SANS}" font-size="16" font-weight="700" fill="{i_}">{escape(ti)}</text>
+    <text x="700" y="{yy}" font-family="{SANS}" font-size="14" fill="{m}">{escape(su)}</text>
+  </g>"""
+
+    css = """
+.row { opacity: 0; animation: row .6s cubic-bezier(.2,.7,.2,1) forwards; }
+@keyframes row { from { opacity: 0; transform: translateX(-12px) } to { opacity: 1; transform: none } }
+"""
+    body = f"""
+{grid(t, W, H)}
+{window(t, 40, 30, 1120, H - 50, "zsh · git log --graph education certifications")}
+<text x="72" y="84" font-family="{MONO}" font-size="15" fill="{i_}"><tspan fill="{ok}">$</tspan> git log --graph <tspan fill="{a}">education</tspan> <tspan fill="{ok}">certifications</tspan></text>
+<line x1="{lane_a}" y1="{edu_ys[0] - 5}" x2="{lane_a}" y2="{merge_y}" stroke="{a}" stroke-width="3"
+  stroke-dasharray="{main_len}" stroke-dashoffset="{main_len}">
+  <animate attributeName="stroke-dashoffset" from="{main_len}" to="0" begin=".4s" dur="2.6s" fill="freeze"/>
+</line>
+<path d="{branch_path}" fill="none" stroke="{ok}" stroke-width="3" stroke-dasharray="900" stroke-dashoffset="900">
+  <animate attributeName="stroke-dashoffset" from="900" to="0" begin="1.4s" dur="2.6s" fill="freeze"/>
+</path>
+{out}
+<g class="row" style="animation-delay:{0.5 + len(rows) * 0.16:.2f}s">
+  <circle cx="{lane_a}" cy="{merge_y}" r="10" fill="{a}"/>
+  <circle cx="{lane_a}" cy="{merge_y}" r="10" fill="none" stroke="{a}" stroke-width="2">
+    <animate attributeName="r" values="10;20" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".6;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="180" y="{merge_y + 5}" font-family="{MONO}" font-size="14" fill="{i_}"><tspan fill="{a}" font-weight="700">HEAD</tspan> merge: business + technology, ready to ship</text>
+</g>
+"""
+    desc = ("Education, newest first: " + "; ".join(f"{ti}, {su}, {d}" for d, ti, su in EDUCATION) +
+            ". Certifications: " + "; ".join(f"{ti}, {su}{', ' + d if d else ''}" for d, ti, su in CERTS) + ".")
+    return svg(W, H, body, "Education and certifications", desc, css)
+
 for theme, pal in THEMES.items():
-    for name, fn in [("header", header), ("highlights", highlights), ("pipeline", pipeline), ("stack", stack)]:
+    for name, fn in [("header", header), ("highlights", highlights), ("pipeline", pipeline), ("stack", stack), ("learning", learning)]:
         with open(f"{OUT}/{name}-{theme}.svg", "w") as f:
             f.write(fn(pal))
 print("ok")

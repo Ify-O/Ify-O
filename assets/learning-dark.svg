@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="738" viewBox="0 0 1200 738" role="img" aria-labelledby="t d">
+<title id="t">Education and certifications</title>
+<desc id="d">Education, newest first: Software &amp; Web Development, MigraCode Barcelona · 600+ hours, full stack, 2025-26; Master in Management, EU Business School · Magna Cum Laude, 2022-25; AWS re/Start, Cloud Computing, MigraCode Barcelona with Amazon Web Services, 2024-25; BA (Hons) Theatre Arts, University of Ibadan · communication and performance, 2012-16; HND Mass Communication, University of Ibadan, 2011. Certifications: Google Ads Search Certification, Google, 2026; AI-Powered Search Ads for Strategists, Google, 2026; Create and Convert Demand with Demand Gen, Google, 2026; Introduction to Python, DataCamp, 2026; AWS Certified Cloud Practitioner, Amazon Web Services, 2025; AWS re/Start Graduate, Amazon Web Services, 2025; Forward Program, McKinsey &amp; Company.</desc>
+<style>
+
+.row { opacity: 0; animation: row .6s cubic-bezier(.2,.7,.2,1) forwards; }
+@keyframes row { from { opacity: 0; transform: translateX(-12px) } to { opacity: 1; transform: none } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#141824" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="738" fill="#0B0D12"/><rect width="1200" height="738" fill="url(#g)"/>
+
+<rect x="40" y="30" width="1120" height="688" rx="10" fill="#12151C" stroke="#232836"/>
+<path d="M40 40a10 10 0 0 1 10-10h1100a10 10 0 0 1 10 10v24H40z" fill="#191D27"/>
+<circle cx="58" cy="47" r="5" fill="#FF5F57"/>
+<circle cx="74" cy="47" r="5" fill="#FEBC2E"/>
+<circle cx="90" cy="47" r="5" fill="#28C840"/>
+<text x="600.0" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9097A6">zsh · git log --graph education certifications</text>
+<text x="72" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#E8EAF0"><tspan fill="#34D399">$</tspan> git log --graph <tspan fill="#8B7BFF">education</tspan> <tspan fill="#34D399">certifications</tspan></text>
+<line x1="96" y1="137" x2="96" y2="668" stroke="#8B7BFF" stroke-width="3"
+  stroke-dasharray="536" stroke-dashoffset="536">
+  <animate attributeName="stroke-dashoffset" from="536" to="0" begin=".4s" dur="2.6s" fill="freeze"/>
+</line>
+<path d="M96,302 C96,342 132,332 132,382 L132,622 C132,652 96,648 96,668" fill="none" stroke="#34D399" stroke-width="3" stroke-dasharray="900" stroke-dashoffset="900">
+  <animate attributeName="stroke-dashoffset" from="900" to="0" begin="1.4s" dur="2.6s" fill="freeze"/>
+</path>
+
+  <g class="row" style="animation-delay:0.50s">
+    <text x="180" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9097A6"># <tspan fill="#8B7BFF" font-weight="700">education</tspan></text>
+    <line x1="180" y1="114" x2="1140" y2="114" stroke="#232836"/>
+  </g>
+  <g class="row" style="animation-delay:0.66s">
+    <circle cx="96" cy="137" r="7" fill="#12151C" stroke="#8B7BFF" stroke-width="3"/>
+    <text x="180" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2025-26</text>
+    <rect x="250" y="126" width="44" height="20" rx="10" fill="rgba(139,123,255,0.14)" stroke="#8B7BFF" stroke-width="1"/>
+    <text x="272" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8B7BFF">edu</text>
+    <text x="310" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">Software &amp; Web Development</text>
+    <text x="700" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">MigraCode Barcelona · 600+ hours, full stack</text>
+  </g>
+  <g class="row" style="animation-delay:0.82s">
+    <circle cx="96" cy="177" r="7" fill="#12151C" stroke="#8B7BFF" stroke-width="3"/>
+    <text x="180" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2022-25</text>
+    <rect x="250" y="166" width="44" height="20" rx="10" fill="rgba(139,123,255,0.14)" stroke="#8B7BFF" stroke-width="1"/>
+    <text x="272" y="180" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8B7BFF">edu</text>
+    <text x="310" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">Master in Management</text>
+    <text x="700" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">EU Business School · Magna Cum Laude</text>
+  </g>
+  <g class="row" style="animation-delay:0.98s">
+    <circle cx="96" cy="217" r="7" fill="#12151C" stroke="#8B7BFF" stroke-width="3"/>
+    <text x="180" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2024-25</text>
+    <rect x="250" y="206" width="44" height="20" rx="10" fill="rgba(139,123,255,0.14)" stroke="#8B7BFF" stroke-width="1"/>
+    <text x="272" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8B7BFF">edu</text>
+    <text x="310" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">AWS re/Start, Cloud Computing</text>
+    <text x="700" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">MigraCode Barcelona with Amazon Web Services</text>
+  </g>
+  <g class="row" style="animation-delay:1.14s">
+    <circle cx="96" cy="257" r="7" fill="#12151C" stroke="#8B7BFF" stroke-width="3"/>
+    <text x="180" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2012-16</text>
+    <rect x="250" y="246" width="44" height="20" rx="10" fill="rgba(139,123,255,0.14)" stroke="#8B7BFF" stroke-width="1"/>
+    <text x="272" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8B7BFF">edu</text>
+    <text x="310" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">BA (Hons) Theatre Arts</text>
+    <text x="700" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">University of Ibadan · communication and performance</text>
+  </g>
+  <g class="row" style="animation-delay:1.30s">
+    <circle cx="96" cy="297" r="7" fill="#12151C" stroke="#8B7BFF" stroke-width="3"/>
+    <text x="180" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2011</text>
+    <rect x="250" y="286" width="44" height="20" rx="10" fill="rgba(139,123,255,0.14)" stroke="#8B7BFF" stroke-width="1"/>
+    <text x="272" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#8B7BFF">edu</text>
+    <text x="310" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">HND Mass Communication</text>
+    <text x="700" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">University of Ibadan</text>
+  </g>
+  <g class="row" style="animation-delay:1.46s">
+    <text x="180" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9097A6"># <tspan fill="#34D399" font-weight="700">certifications</tspan></text>
+    <line x1="180" y1="354" x2="1140" y2="354" stroke="#232836"/>
+  </g>
+  <g class="row" style="animation-delay:1.62s">
+    <circle cx="132" cy="377" r="7" fill="#12151C" stroke="#34D399" stroke-width="3"/>
+    <text x="180" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2026</text>
+    <rect x="250" y="366" width="44" height="20" rx="10" fill="none" stroke="#34D399" stroke-width="1"/>
+    <text x="272" y="380" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#34D399">cert</text>
+    <text x="310" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">Google Ads Search Certification</text>
+    <text x="700" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">Google</text>
+  </g>
+  <g class="row" style="animation-delay:1.78s">
+    <circle cx="132" cy="417" r="7" fill="#12151C" stroke="#34D399" stroke-width="3"/>
+    <text x="180" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2026</text>
+    <rect x="250" y="406" width="44" height="20" rx="10" fill="none" stroke="#34D399" stroke-width="1"/>
+    <text x="272" y="420" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#34D399">cert</text>
+    <text x="310" y="422" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">AI-Powered Search Ads for Strategists</text>
+    <text x="700" y="422" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">Google</text>
+  </g>
+  <g class="row" style="animation-delay:1.94s">
+    <circle cx="132" cy="457" r="7" fill="#12151C" stroke="#34D399" stroke-width="3"/>
+    <text x="180" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2026</text>
+    <rect x="250" y="446" width="44" height="20" rx="10" fill="none" stroke="#34D399" stroke-width="1"/>
+    <text x="272" y="460" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#34D399">cert</text>
+    <text x="310" y="462" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">Create and Convert Demand with Demand Gen</text>
+    <text x="700" y="462" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">Google</text>
+  </g>
+  <g class="row" style="animation-delay:2.10s">
+    <circle cx="132" cy="497" r="7" fill="#12151C" stroke="#34D399" stroke-width="3"/>
+    <text x="180" y="502" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2026</text>
+    <rect x="250" y="486" width="44" height="20" rx="10" fill="none" stroke="#34D399" stroke-width="1"/>
+    <text x="272" y="500" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#34D399">cert</text>
+    <text x="310" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">Introduction to Python</text>
+    <text x="700" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">DataCamp</text>
+  </g>
+  <g class="row" style="animation-delay:2.26s">
+    <circle cx="132" cy="537" r="7" fill="#12151C" stroke="#34D399" stroke-width="3"/>
+    <text x="180" y="542" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2025</text>
+    <rect x="250" y="526" width="44" height="20" rx="10" fill="none" stroke="#34D399" stroke-width="1"/>
+    <text x="272" y="540" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#34D399">cert</text>
+    <text x="310" y="542" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">AWS Certified Cloud Practitioner</text>
+    <text x="700" y="542" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">Amazon Web Services</text>
+  </g>
+  <g class="row" style="animation-delay:2.42s">
+    <circle cx="132" cy="577" r="7" fill="#12151C" stroke="#34D399" stroke-width="3"/>
+    <text x="180" y="582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">2025</text>
+    <rect x="250" y="566" width="44" height="20" rx="10" fill="none" stroke="#34D399" stroke-width="1"/>
+    <text x="272" y="580" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#34D399">cert</text>
+    <text x="310" y="582" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">AWS re/Start Graduate</text>
+    <text x="700" y="582" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">Amazon Web Services</text>
+  </g>
+  <g class="row" style="animation-delay:2.58s">
+    <circle cx="132" cy="617" r="7" fill="#12151C" stroke="#34D399" stroke-width="3"/>
+    <text x="180" y="622" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5C6373">----</text>
+    <rect x="250" y="606" width="44" height="20" rx="10" fill="none" stroke="#34D399" stroke-width="1"/>
+    <text x="272" y="620" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#34D399">cert</text>
+    <text x="310" y="622" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8EAF0">Forward Program</text>
+    <text x="700" y="622" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9097A6">McKinsey &amp; Company</text>
+  </g>
+<g class="row" style="animation-delay:2.74s">
+  <circle cx="96" cy="668" r="10" fill="#8B7BFF"/>
+  <circle cx="96" cy="668" r="10" fill="none" stroke="#8B7BFF" stroke-width="2">
+    <animate attributeName="r" values="10;20" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".6;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="180" y="673" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#E8EAF0"><tspan fill="#8B7BFF" font-weight="700">HEAD</tspan> merge: business + technology, ready to ship</text>
+</g>
+
+</svg>

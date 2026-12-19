@@ -5,11 +5,12 @@
 
 ### `whoami`
 
-I'm the person who can sit in the client meeting **and** open the editor afterwards.
+**AI and paid media professional** with 8+ years in commercial roles and a hands-on technical toolkit. I design and ship AI agents and automations, run high-value Google Ads accounts, and build the web and cloud systems they depend on.
 
-By day I manage high-value Google Ads accounts across the UK and Ireland. Before that, I built a B2B wholesale business from the ground up to eight-figure (₦) annual revenue, so I think in margins, pipelines and customers before I think in code. Then I learned to build: AWS cloud, full-stack web development, and now AI agents with Claude.
-
-On GitHub you'll find the building side: agents, automations, secure web apps and cloud experiments. AI speeds up my work, but every change is reviewed, tested and made with people's data in mind.
+- **Now:** High-Value Account Manager, Google Ads, for clients across the UK and Ireland: account strategy, optimisation and revenue growth.
+- **Before:** founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue, selling across Africa, Europe, the UK and the US.
+- **What I bring:** commercial judgement and technical delivery in one person. I scope the problem with stakeholders, build the solution with Claude, Python and React, and deploy it on AWS.
+- **How I use AI:** as a force multiplier, not a shortcut. Changes are reviewed, code is tested, and data protection is designed in from the start.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
@@ -27,13 +28,13 @@ On GitHub you'll find the building side: agents, automations, secure web apps an
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[Kiakia](https://github.com/Ify-O/kiakia)** | One inbox for every chat channel, ranked by who has waited longest. Voice notes become text, payment links go out in a tap, and Claude drafts replies through MCP for the owner to approve. | Python, FastAPI, PostgreSQL, React, TypeScript, Docker, Anthropic API, MCP |
-| **Trinillian Digital** <br><sub>private repository</sub> | A business website that takes bookings and enquiries without risking client data: field-level AES-256-GCM encryption, two-factor admin, CSRF protection, a strict CSP and email-confirmed bookings, all covered by tests. | Node.js, Express, HTML, CSS, JavaScript |
-| **[Wholesale Accessories Hub](https://github.com/Ify-O/Wholesale-Accessories-Hub-Website)** <br><sub>[live site](https://wholesaleaccessorieshub.netlify.app/)</sub> | A responsive wholesale catalogue with contact automation and WhatsApp integration. | HTML, CSS, JavaScript, Netlify |
-| **[AWS Three-Tier Architecture](https://nextwork.ai/amused_purple_shy_whio/docs/aws-networks-cloudfront)** | A secure, scalable hosting design. Presentation tier live: S3 behind CloudFront, locked down with Origin Access Control and IAM. | AWS S3, CloudFront, IAM, VPC |
-| **[AWS CloudFormation](https://github.com/Ify-O/AUTOMATION-WITH-CLOUDFORMATION-YAML)** | Infrastructure deployed from code with CloudFormation stacks. | AWS, YAML |
-| **[Investment IQ](https://github.com/jannahpitogo/investIQ)** <br><sub>[live site](https://investiq-migracode.netlify.app/)</sub> | Team MVP: a guided questionnaire for beginner investors. I worked on product design and built the React front end. | React, JavaScript, CSS |
-| **[Real-Time Chat](https://github.com/Ify-O/Chat-App)** <br><sub>[live site](https://mc-chatapp.netlify.app/)</sub> | A Node and Express REST API with live polling, validation and error handling, deployed on Render and Netlify. | Node.js, Express, REST |
+| **[Kiakia](https://github.com/Ify-O/kiakia)** | Designed and built an AI-assisted customer inbox for small businesses: every chat channel in one queue, ranked by wait time, with voice-note transcription, payment links and Claude drafting replies through MCP for a human to approve. | Python, FastAPI, PostgreSQL, React, TypeScript, Docker, Anthropic API, MCP |
+| **Trinillian Digital** <br><sub>private repository</sub> | Built a security-first agency website: field-level AES-256-GCM encryption, two-factor admin, CSRF protection, a strict CSP and email-confirmed bookings. Passed an independent security review with every finding fixed and covered by tests. | Node.js, Express, HTML, CSS, JavaScript |
+| **[Wholesale Accessories Hub](https://github.com/Ify-O/Wholesale-Accessories-Hub-Website)** <br><sub>[live site](https://wholesaleaccessorieshub.netlify.app/)</sub> | Built and deployed a responsive wholesale catalogue with contact automation and WhatsApp integration for a live business. | HTML, CSS, JavaScript, Netlify |
+| **[AWS Three-Tier Architecture](https://nextwork.ai/amused_purple_shy_whio/docs/aws-networks-cloudfront)** | Designed a secure, scalable three-tier hosting architecture and delivered the presentation tier: S3 behind CloudFront, locked down with Origin Access Control and IAM. | AWS S3, CloudFront, IAM, VPC |
+| **[AWS CloudFormation](https://github.com/Ify-O/AUTOMATION-WITH-CLOUDFORMATION-YAML)** | Provisioned AWS infrastructure as code with CloudFormation stacks. | AWS, YAML |
+| **[Investment IQ](https://github.com/jannahpitogo/investIQ)** <br><sub>[live site](https://investiq-migracode.netlify.app/)</sub> | Delivered a team MVP that guides beginner investors to values-aligned portfolios: product design and the React front end. | React, JavaScript, CSS |
+| **[Real-Time Chat](https://github.com/Ify-O/Chat-App)** <br><sub>[live site](https://mc-chatapp.netlify.app/)</sub> | Built a Node and Express REST API with live polling, validation and error handling, deployed across Render and Netlify. | Node.js, Express, REST |
 
 ### `ls ~/stack --rings`
 
@@ -42,26 +43,21 @@ On GitHub you'll find the building side: agents, automations, secure web apps an
   <img src="assets/stack-light.svg" width="100%" alt="My stack as three rotating rings. Inner ring, AI and agents: Claude, Gemini, Anthropic API, MCP, AI agents. Middle ring, marketing, CRM and data: Google Ads, Meta Ads, TikTok Ads, GA4, Tag Manager, Sales CRM, Salesforce, Apollo.io, Airtable, Notion, Slack, Google Sheets. Outer ring, build and cloud: Python, FastAPI, PostgreSQL, SQL, JavaScript, TypeScript, React, Node.js, Express, HTML and CSS, Docker, AWS, CloudFormation, Vercel, Supabase, Netlify, Git, Bash, Vitest, Jupyter.">
 </picture>
 
-### `ls ~/certificates`
+### `git log education certifications`
 
-| | Issuer | Year |
-| --- | --- | --- |
-| [Google Ads Search Certification](https://skillshop.credential.net/e2ced142-1eaf-42f0-886d-f4cb11dfadb3) | Google | 2026 |
-| [Foundations of AI-Powered Search Ads for Strategists](https://skillshop.credential.net/0b3835bf-5a77-4a7b-8a7c-90187a12b8dd) | Google | 2026 |
-| [Create and Convert Demand with Demand Gen](https://skillshop.credential.net/90441db1-b6ba-4697-a97a-ac354d2e2723) | Google | 2026 |
-| [Introduction to Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/98e86910517914877aba3815483a2515559e15ce) | DataCamp | 2026 |
-| [AWS Certified Cloud Practitioner](https://www.credly.com/badges/62fc133e-f29f-4f61-bf04-feb147869f3e/public_url) | Amazon Web Services | 2025 |
-| [AWS re/Start Graduate](https://www.credly.com/badges/74611a27-e9e2-4586-95fe-6d1c8b051c19/public_url) | Amazon Web Services | 2025 |
-| [Forward Program](https://www.credly.com/badges/e5e5bdec-2d63-4d49-86aa-668536eacc94/linked_in_profile) | McKinsey & Company | |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/learning-dark.svg">
+  <img src="assets/learning-light.svg" width="100%" alt="Education and certifications as a git history. Education: Software and Web Development, MigraCode Barcelona, 600+ hours, 2025 to 2026; Master in Management, EU Business School, Magna Cum Laude, 2022 to 2025; AWS re/Start Cloud Computing, 2024 to 2025; BA (Hons) Theatre Arts, University of Ibadan, 2012 to 2016; HND Mass Communication, University of Ibadan, 2011. Certifications: Google Ads Search, AI-Powered Search Ads for Strategists, Demand Gen, Introduction to Python (2026); AWS Certified Cloud Practitioner and AWS re/Start Graduate (2025); McKinsey Forward Program.">
+</picture>
 
-<sub>**Education:** Master in Management, Magna Cum Laude (EU Business School) · Software & Web Development, 600+ hours (MigraCode Barcelona) · AWS re/Start, Cloud Computing (MigraCode Barcelona) · BA (Hons) Theatre Arts and HND Mass Communication (University of Ibadan)</sub>
+<sub>**Verify:** [Google Ads Search](https://skillshop.credential.net/e2ced142-1eaf-42f0-886d-f4cb11dfadb3) · [AI-Powered Search Ads](https://skillshop.credential.net/0b3835bf-5a77-4a7b-8a7c-90187a12b8dd) · [Demand Gen](https://skillshop.credential.net/90441db1-b6ba-4697-a97a-ac354d2e2723) · [Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/98e86910517914877aba3815483a2515559e15ce) · [AWS Cloud Practitioner](https://www.credly.com/badges/62fc133e-f29f-4f61-bf04-feb147869f3e/public_url) · [AWS re/Start](https://www.credly.com/badges/74611a27-e9e2-4586-95fe-6d1c8b051c19/public_url) · [McKinsey Forward](https://www.credly.com/badges/e5e5bdec-2d63-4d49-86aa-668536eacc94/linked_in_profile)</sub>
 
 ### `man ifeoma`
 
-The skills that don't show up in a commit history: clear communication (theatre and radio trained), client relationships, negotiation, leading a team of eight, managing 10+ international supplier partnerships, and selling across Africa, Europe, the UK and the US. They decide *what* gets built; the code decides *how*.
+The skills behind the code: stakeholder and client management, negotiation, team leadership (a team of eight), supplier management (10+ international partners) and clear communication, trained in theatre and broadcasting. They decide *what* is worth building; the engineering decides *how*.
 
 ### `ping ifeoma`
 
-Open to roles where AI, paid media and technology meet, and to freelance work in AI automation, paid media and web.
+Open to mid-level roles where AI, paid media and technology meet, and to freelance projects in AI automation, paid media and web.
 
 [LinkedIn](https://www.linkedin.com/in/ifeoma-osegbo/) · [Email](mailto:osegboifeoma3@gmail.com)
