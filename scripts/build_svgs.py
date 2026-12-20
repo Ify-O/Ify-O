@@ -87,7 +87,7 @@ def header(t):
     code = [
         [("const ", a), ("ifeoma", i_), (" = {", m)],
         [("  role", k), (": ", m), ('"High-Value Account Manager, Google Ads"', s), (",", m)],
-        [("  focus", k), (": [", m), ('"AI agents"', s), (", ", m), ('"paid media"', s), (", ", m), ('"automation"', s), ("],", m)],
+        [("  focus", k), (": [", m), ('"AI agents"', s), (", ", m), ('"web apps"', s), (", ", m), ('"automation"', s), ("],", m)],
         [("  builds", k), (": [", m), ('"Kiakia"', s), (", ", m), ('"secure web apps"', s), ("],", m)],
         [("  stack", k), (": [", m), ('"Claude"', s), (", ", m), ('"Python"', s), (", ", m), ('"React"', s), (", ", m), ('"AWS"', s), ("],", m)],
         [("  certified", k), (": [", m), ('"AWS"', s), (", ", m), ('"Google Ads Search"', s), ("],", m)],
@@ -104,7 +104,7 @@ def header(t):
 
     # node network
     cx, cy = 950, 300
-    names = ["AI agents", "Paid media", "CRM", "Data", "Automation", "Cloud"]
+    names = ["AI agents", "Web apps", "CRM", "Data", "Automation", "Cloud"]
     nodes, edges, pulses = "", "", ""
     pts = []
     for j, n in enumerate(names):
@@ -165,9 +165,9 @@ def header(t):
 '''
     return svg(W, H, body, "Ifeoma Osegbo",
                "Ifeoma Osegbo. Business problems in, working solutions out. A code editor types out a profile: "
-               "Account Manager in Google Ads, focused on AI agents, paid media and automation, building Kiakia "
+               "Account Manager in Google Ads, focused on AI agents, automation and web apps, building Kiakia "
                "and secure web apps with Claude, Python, React and AWS, certified in AWS and Google Ads Search. "
-               "Beside it, a network links AI agents, paid media, CRM, data, automation and cloud.", css)
+               "Beside it, a network links AI agents, web apps, CRM, data, automation and cloud.", css)
 
 
 # ---------------------------------------------------------------- highlights (terminal)
@@ -177,7 +177,7 @@ def highlights(t):
     a, m, i_, ok = t["accent"], t["muted"], t["ink"], t["ok"]
     rows = [
         ("✓", ok, "8+ yrs  ", "sales, business development and client relationships"),
-        ("✓", ok, "2+ yrs  ", "paid media across Google, Meta and TikTok"),
+        ("✓", ok, "AI      ", "designs and ships AI agents and automations with Claude"),
         ("✓", ok, "AWS     ", "Certified Cloud Practitioner, trained software developer"),
         ("✓", ok, "Master's", "in Business Management, Magna Cum Laude"),
         ("→", a, "now     ", "High-Value Account Manager, Google Ads · TP · UK & Ireland"),
@@ -203,8 +203,8 @@ def highlights(t):
 </rect>
 '''
     return svg(W, H, body, "Highlights",
-               "8+ years in sales, business development and client relationships. 2+ years in paid media across "
-               "Google, Meta and TikTok. AWS Certified Cloud Practitioner and trained software developer. "
+               "8+ years in sales, business development and client relationships. "
+               "Designs and ships AI agents and automations with Claude. AWS Certified Cloud Practitioner and trained software developer. "
                "Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.",
                css)
 
@@ -274,7 +274,7 @@ def pipeline(t):
 
 RINGS = [
     (118, 12, "accent", 70, "Claude · Gemini · Anthropic API · MCP · AI agents · Claude · Gemini · Anthropic API · MCP · AI agents · "),
-    (190, 13, "ink", -95, "Google Ads · Meta Ads · TikTok Ads · GA4 · Tag Manager · Sales CRM · Salesforce · Apollo.io · Airtable · Notion · Slack · Google Sheets · "),
+    (190, 13, "ink", -95, "GA4 · Tag Manager · Sales CRM · Salesforce · Apollo.io · Airtable · Notion · Slack · Google Sheets · "),
     (262, 13, "muted", 130, "Python · FastAPI · PostgreSQL · SQL · JavaScript · TypeScript · React · Node.js · Express · HTML & CSS · Docker · AWS · CloudFormation · Vercel · Supabase · Netlify · Git · Bash · Vitest · Jupyter · "),
 ]
 
@@ -297,7 +297,7 @@ def stack(t):
     <circle cx="{cx + r - size / 2 - 2}" cy="{cy}" r="3" fill="{t['accent']}"/>
   </g>'''
     legend = ""
-    for j, (label, col) in enumerate([("AI and agents", "accent"), ("marketing, CRM, data", "ink"), ("build, cloud, ship", "muted")]):
+    for j, (label, col) in enumerate([("AI and agents", "accent"), ("analytics, CRM, data", "ink"), ("build, cloud, ship", "muted")]):
         legend += f'''
   <circle cx="66" cy="{520 + j * 24}" r="5" fill="{t[col]}"/>
   <text x="80" y="{525 + j * 24}" font-family="{MONO}" font-size="13" fill="{t['muted']}">{['inner', 'middle', 'outer'][j]} · {label}</text>'''
@@ -309,7 +309,7 @@ def stack(t):
   <animate attributeName="opacity" values=".4;0" dur="3s" repeatCount="indefinite"/>
 </circle>
 <text x="{cx}" y="{cy - 2}" text-anchor="middle" font-family="{MONO}" font-size="15" font-weight="700" fill="#FFFFFF">stack</text>
-<text x="{cx}" y="{cy + 18}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="#FFFFFF" opacity=".8">37 tools</text>
+<text x="{cx}" y="{cy + 18}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="#FFFFFF" opacity=".8">{sum(len({x.strip() for x in r[4].split("·") if x.strip()}) for r in RINGS)} tools</text>
 {rings}
 <text x="60" y="52" font-family="{MONO}" font-size="14" fill="{t['muted']}"><tspan fill="{t['accent']}">$</tspan> ls ~/stack --rings</text>
 {legend}

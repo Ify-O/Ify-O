@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
 <title id="t">Ifeoma Osegbo</title>
-<desc id="d">Ifeoma Osegbo. Business problems in, working solutions out. A code editor types out a profile: Account Manager in Google Ads, focused on AI agents, paid media and automation, building Kiakia and secure web apps with Claude, Python, React and AWS, certified in AWS and Google Ads Search. Beside it, a network links AI agents, paid media, CRM, data, automation and cloud.</desc>
+<desc id="d">Ifeoma Osegbo. Business problems in, working solutions out. A code editor types out a profile: Account Manager in Google Ads, focused on AI agents, automation and web apps, building Kiakia and secure web apps with Claude, Python, React and AWS, certified in AWS and Google Ads Search. Beside it, a network links AI agents, web apps, CRM, data, automation and cloud.</desc>
 <style>
 
 .in { opacity: 0; animation: in .8s cubic-bezier(.2,.7,.2,1) forwards; }
@@ -39,31 +39,31 @@
   </rect></clipPath>
   <text x="106" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" xml:space="preserve" clip-path="url(#cl1)"><tspan fill="#B4235A">  role</tspan><tspan fill="#5E6270">: </tspan><tspan fill="#0E7C66">"High-Value Account Manager, Google Ads"</tspan><tspan fill="#5E6270">,</tspan></text>
   <clipPath id="cl2"><rect x="106" y="293.5" height="24.5" width="0">
-    <animate attributeName="width" from="0" to="449.2" begin="2.00s" dur="0.82s" fill="freeze"/>
+    <animate attributeName="width" from="0" to="431.7" begin="2.00s" dur="0.78s" fill="freeze"/>
   </rect></clipPath>
-  <text x="106" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" xml:space="preserve" clip-path="url(#cl2)"><tspan fill="#B4235A">  focus</tspan><tspan fill="#5E6270">: [</tspan><tspan fill="#0E7C66">"AI agents"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"paid media"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"automation"</tspan><tspan fill="#5E6270">],</tspan></text>
+  <text x="106" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" xml:space="preserve" clip-path="url(#cl2)"><tspan fill="#B4235A">  focus</tspan><tspan fill="#5E6270">: [</tspan><tspan fill="#0E7C66">"AI agents"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"web apps"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"automation"</tspan><tspan fill="#5E6270">],</tspan></text>
   <clipPath id="cl3"><rect x="106" y="317.5" height="24.5" width="0">
-    <animate attributeName="width" from="0" to="353.2" begin="2.90s" dur="0.64s" fill="freeze"/>
+    <animate attributeName="width" from="0" to="353.2" begin="2.86s" dur="0.64s" fill="freeze"/>
   </rect></clipPath>
   <text x="106" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" xml:space="preserve" clip-path="url(#cl3)"><tspan fill="#B4235A">  builds</tspan><tspan fill="#5E6270">: [</tspan><tspan fill="#0E7C66">"Kiakia"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"secure web apps"</tspan><tspan fill="#5E6270">],</tspan></text>
   <clipPath id="cl4"><rect x="106" y="341.5" height="24.5" width="0">
-    <animate attributeName="width" from="0" to="405.5" begin="3.62s" dur="0.74s" fill="freeze"/>
+    <animate attributeName="width" from="0" to="405.5" begin="3.58s" dur="0.74s" fill="freeze"/>
   </rect></clipPath>
   <text x="106" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" xml:space="preserve" clip-path="url(#cl4)"><tspan fill="#B4235A">  stack</tspan><tspan fill="#5E6270">: [</tspan><tspan fill="#0E7C66">"Claude"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"Python"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"React"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"AWS"</tspan><tspan fill="#5E6270">],</tspan></text>
   <clipPath id="cl5"><rect x="106" y="365.5" height="24.5" width="0">
-    <animate attributeName="width" from="0" to="370.6" begin="4.43s" dur="0.67s" fill="freeze"/>
+    <animate attributeName="width" from="0" to="370.6" begin="4.40s" dur="0.67s" fill="freeze"/>
   </rect></clipPath>
   <text x="106" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" xml:space="preserve" clip-path="url(#cl5)"><tspan fill="#B4235A">  certified</tspan><tspan fill="#5E6270">: [</tspan><tspan fill="#0E7C66">"AWS"</tspan><tspan fill="#5E6270">, </tspan><tspan fill="#0E7C66">"Google Ads Search"</tspan><tspan fill="#5E6270">],</tspan></text>
   <clipPath id="cl6"><rect x="106" y="389.5" height="24.5" width="0">
-    <animate attributeName="width" from="0" to="126.2" begin="5.18s" dur="0.22s" fill="freeze"/>
+    <animate attributeName="width" from="0" to="126.2" begin="5.15s" dur="0.22s" fill="freeze"/>
   </rect></clipPath>
   <text x="106" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" xml:space="preserve" clip-path="url(#cl6)"><tspan fill="#B4235A">  ships</tspan><tspan fill="#5E6270">: </tspan><tspan fill="#5B3DF5">true</tspan><tspan fill="#5E6270">,</tspan></text>
   <clipPath id="cl7"><rect x="106" y="413.5" height="24.5" width="0">
-    <animate attributeName="width" from="0" to="21.5" begin="5.49s" dur="0.15s" fill="freeze"/>
+    <animate attributeName="width" from="0" to="21.5" begin="5.46s" dur="0.15s" fill="freeze"/>
   </rect></clipPath>
   <text x="106" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" xml:space="preserve" clip-path="url(#cl7)"><tspan fill="#5E6270">};</tspan></text>
   <rect class="blink" x="125.5" y="416" width="8" height="17" fill="#5B3DF5" opacity="0">
-    <set attributeName="opacity" to="1" begin="5.72s"/>
+    <set attributeName="opacity" to="1" begin="5.69s"/>
   </rect>
 </g>
 <g class="in i4">
@@ -104,7 +104,7 @@
     <animate attributeName="r" values="12;20;12" dur="2.4s" begin="2.6s" repeatCount="indefinite"/>
   </circle>
   <circle cx="1092.9" cy="225.0" r="8" fill="#FFFFFF" stroke="#5B3DF5" stroke-width="2.5"/>
-  <text x="1092.9" y="201.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#14151A">Paid media</text>
+  <text x="1092.9" y="201.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#14151A">Web apps</text>
   <circle cx="1092.9" cy="375.0" r="15" fill="rgba(91,61,245,0.10)">
     <animate attributeName="r" values="12;20;12" dur="2.4s" begin="3.0s" repeatCount="indefinite"/>
   </circle>

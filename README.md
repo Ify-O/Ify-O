@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Ifeoma Osegbo. Business problems in, working solutions out. A code editor types out a profile: High-Value Account Manager in Google Ads, focused on AI agents, paid media and automation, building Kiakia and secure web apps with Claude, Python, React and AWS, certified in AWS and Google Ads Search.">
+  <img src="assets/header-light.svg" width="100%" alt="Ifeoma Osegbo. Business problems in, working solutions out. A code editor types out a profile: High-Value Account Manager in Google Ads, focused on AI agents, automation and web apps, building Kiakia and secure web apps with Claude, Python, React and AWS, certified in AWS and Google Ads Search.">
 </picture>
 
 ### `whoami`
 
-**AI and paid media professional** with 8+ years in commercial roles and a hands-on technical toolkit. I design and ship AI agents and automations, run high-value Google Ads accounts, and build the web and cloud systems they depend on.
+**AI and automation professional** with 8+ years in commercial roles and a hands-on technical toolkit. I design and ship AI agents and automations, and build the web and cloud systems they depend on.
 
 - **Now:** High-Value Account Manager, Google Ads, for clients across the UK and Ireland: account strategy, optimisation and revenue growth.
 - **Before:** founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue, selling across Africa, Europe, the UK and the US.
@@ -14,7 +14,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
-  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: 8+ years in sales, business development and client relationships. 2+ years in paid media across Google, Meta and TikTok. AWS Certified Cloud Practitioner and trained software developer. Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.">
+  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: 8+ years in sales, business development and client relationships. Designs and ships AI agents and automations with Claude. AWS Certified Cloud Practitioner and trained software developer. Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.">
 </picture>
 
 ### `cat how-i-work.yml`
@@ -29,8 +29,8 @@
 | Project | What it does | Built with |
 | --- | --- | --- |
 | **[Kiakia](https://github.com/Ify-O/kiakia)** | Designed and built an AI-assisted customer inbox for small businesses: every chat channel in one queue, ranked by wait time, with voice-note transcription, payment links and Claude drafting replies through MCP for a human to approve. | Python, FastAPI, PostgreSQL, React, TypeScript, Docker, Anthropic API, MCP |
-| **Trinillian Digital** <br><sub>private repository</sub> | Built a security-first agency website: field-level AES-256-GCM encryption, two-factor admin, CSRF protection, a strict CSP and email-confirmed bookings. Passed an independent security review with every finding fixed and covered by tests. | Node.js, Express, HTML, CSS, JavaScript |
-| **[Wholesale Accessories Hub](https://github.com/Ify-O/Wholesale-Accessories-Hub-Website)** <br><sub>[live site](https://wholesaleaccessorieshub.netlify.app/)</sub> | Built and deployed a responsive wholesale catalogue with contact automation and WhatsApp integration for a live business. | HTML, CSS, JavaScript, Netlify |
+| **Trinillian Digital** <br><sub>private repository</sub> | A security-first website built for a digital brand: field-level AES-256-GCM encryption, two-factor admin, CSRF protection, a strict CSP and email-confirmed bookings. Passed an independent security review with every finding fixed and covered by tests. | Node.js, Express, HTML, CSS, JavaScript |
+| **[Wholesale Accessories Hub](https://github.com/Ify-O/Wholesale-Accessories-Hub-Website)** <br><sub>[live site](https://wholesaleaccessorieshub.netlify.app/)</sub> | Built and deployed a responsive wholesale catalogue with contact automation and WhatsApp integration for a jewellery brand. | HTML, CSS, JavaScript, Netlify |
 | **[AWS Three-Tier Architecture](https://nextwork.ai/amused_purple_shy_whio/docs/aws-networks-cloudfront)** | Designed a secure, scalable three-tier hosting architecture and delivered the presentation tier: S3 behind CloudFront, locked down with Origin Access Control and IAM. | AWS S3, CloudFront, IAM, VPC |
 | **[AWS CloudFormation](https://github.com/Ify-O/AUTOMATION-WITH-CLOUDFORMATION-YAML)** | Provisioned AWS infrastructure as code with CloudFormation stacks. | AWS, YAML |
 | **[Investment IQ](https://github.com/jannahpitogo/investIQ)** <br><sub>[live site](https://investiq-migracode.netlify.app/)</sub> | Delivered a team MVP that guides beginner investors to values-aligned portfolios: product design and the React front end. | React, JavaScript, CSS |
@@ -40,7 +40,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="My stack as three rotating rings. Inner ring, AI and agents: Claude, Gemini, Anthropic API, MCP, AI agents. Middle ring, marketing, CRM and data: Google Ads, Meta Ads, TikTok Ads, GA4, Tag Manager, Sales CRM, Salesforce, Apollo.io, Airtable, Notion, Slack, Google Sheets. Outer ring, build and cloud: Python, FastAPI, PostgreSQL, SQL, JavaScript, TypeScript, React, Node.js, Express, HTML and CSS, Docker, AWS, CloudFormation, Vercel, Supabase, Netlify, Git, Bash, Vitest, Jupyter.">
+  <img src="assets/stack-light.svg" width="100%" alt="My stack as three rotating rings. Inner ring, AI and agents: Claude, Gemini, Anthropic API, MCP, AI agents. Middle ring, analytics, CRM and data: GA4, Tag Manager, Sales CRM, Salesforce, Apollo.io, Airtable, Notion, Slack, Google Sheets. Outer ring, build and cloud: Python, FastAPI, PostgreSQL, SQL, JavaScript, TypeScript, React, Node.js, Express, HTML and CSS, Docker, AWS, CloudFormation, Vercel, Supabase, Netlify, Git, Bash, Vitest, Jupyter.">
 </picture>
 
 ### `git log education certifications`
@@ -58,6 +58,6 @@ The skills behind the code: stakeholder and client management, negotiation, team
 
 ### `ping ifeoma`
 
-Open to mid-level roles where AI, paid media and technology meet, and to freelance projects in AI automation, paid media and web.
+Open to conversations about roles and projects in AI, automation and technology.
 
 [LinkedIn](https://www.linkedin.com/in/ifeoma-osegbo/) · [Email](mailto:osegboifeoma3@gmail.com)
