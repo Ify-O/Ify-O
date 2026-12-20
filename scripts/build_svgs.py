@@ -177,7 +177,7 @@ def highlights(t):
     a, m, i_, ok = t["accent"], t["muted"], t["ink"], t["ok"]
     rows = [
         ("✓", ok, "8+ yrs  ", "sales, business development and client relationships"),
-        ("✓", ok, "AI      ", "designs and ships AI agents and automations with Claude"),
+        ("✓", ok, "AI      ", "designs and ships AI agents and automations"),
         ("✓", ok, "AWS     ", "Certified Cloud Practitioner, trained software developer"),
         ("✓", ok, "Master's", "in Business Management, Magna Cum Laude"),
         ("→", a, "now     ", "High-Value Account Manager, Google Ads · TP · UK & Ireland"),
@@ -204,7 +204,7 @@ def highlights(t):
 '''
     return svg(W, H, body, "Highlights",
                "8+ years in sales, business development and client relationships. "
-               "Designs and ships AI agents and automations with Claude. AWS Certified Cloud Practitioner and trained software developer. "
+               "Designs and ships AI agents and automations. AWS Certified Cloud Practitioner and trained software developer. "
                "Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.",
                css)
 

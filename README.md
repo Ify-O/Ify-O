@@ -14,7 +14,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
-  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: 8+ years in sales, business development and client relationships. Designs and ships AI agents and automations with Claude. AWS Certified Cloud Practitioner and trained software developer. Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.">
+  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: 8+ years in sales, business development and client relationships. Designs and ships AI agents and automations. AWS Certified Cloud Practitioner and trained software developer. Master's in Business Management, Magna Cum Laude. Now: High-Value Account Manager, Google Ads, TP, UK and Ireland.">
 </picture>
 
 ### `cat how-i-work.yml`
